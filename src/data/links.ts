@@ -12,6 +12,7 @@ export const PROFILE_LINKS: InteractableLink[] = [
   { label: "LinkedIn", url: "https://www.linkedin.com/in/RezaTaheri01/" },
   { label: "Email", url: "mailto:reza.taheri.pgmr@gmail.com" },
   { label: "Telegram", url: "https://t.me/RezaTaheri001" },
+  { label: "Resume", url: "https://github.com/RezaTaheri01/my-portfolio-game/blob/main/resume/Reza_Taheri_Resume.pdf" },
 ];
 
 // Named link sets that dialogue nodes can reference: `"links": "profile"`.
