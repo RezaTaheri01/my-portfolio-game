@@ -19,7 +19,7 @@ import { QUALITY } from "../../game/performance";
 
 const VIEW_HEIGHT = 720; // what the player sees (matches canvas height)
 const GROUND_Y = 640;
-const GROUND_THICKNESS = 80 * 3; // 240px of ground (filler extends below the view)
+const GROUND_THICKNESS = 80 * 16; // 1280px of ground (filler extends below the view)
 const WORLD_WIDTH = 2000;
 // +20 because the ground sprite's top sits 20px below GROUND_Y
 const WORLD_HEIGHT = GROUND_Y + 20 + GROUND_THICKNESS; // 900
@@ -690,4 +690,4 @@ export class LobbyScene extends Phaser.Scene {
     draw();
     layout();
   }
-}
+}
